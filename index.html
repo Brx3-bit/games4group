@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>games4group.com — Pick Your Game</title>
+  <meta
+    name="description"
+    content="Choose where to play on games4group.com: head to Edge Your Guess for Top 15 party & daily challenges or KNOWZY GAMES for ChronoSort."
+  />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="games4group.com — Pick Your Game" />
+  <meta
+    property="og:description"
+    content="Head straight to Edge Your Guess or KNOWZY GAMES."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://games4group.com/" />
+
+  <!-- Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Space Grotesk"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FFFDF2',
+            ink: '#09090B',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="min-h-screen bg-cream text-ink font-sans antialiased flex flex-col justify-between selection:bg-ink selection:text-cream">
+  <!-- Top Bar -->
+  <header class="w-full max-w-4xl mx-auto px-6 pt-8 pb-4 flex items-center justify-between">
+    <a
+      href="https://games4group.com"
+      class="font-display text-xl sm:text-2xl font-bold tracking-tight"
+    >
+      games4group.com
+    </a>
+    <span class="text-xs font-medium uppercase tracking-widest text-zinc-600 border border-ink/20 rounded-full px-3 py-1">
+      2 Destinations
+    </span>
+  </header>
+
+  <!-- Main Redirect Choices -->
+  <main class="w-full max-w-4xl mx-auto px-6 py-10 sm:py-14 flex-1 flex flex-col justify-center">
+    <div class="max-w-2xl mb-10">
+      <h1 class="font-display text-4xl sm:text-5xl font-bold tracking-tight leading-[1.08] mb-3">
+        Where do you want to play?
+      </h1>
+      <p class="text-base sm:text-lg text-zinc-700">
+        Select a destination below to jump straight into the game.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Option 1: Edge Your Guess -->
+      <a
+        href="https://www.edgeyourguess.com"
+        class="group relative flex flex-col justify-between rounded-2xl border-2 border-ink bg-white p-7 sm:p-8 transition-all duration-150 hover:-translate-y-1 hover:shadow-[6px_6px_0px_#09090B] focus:outline-none focus:ring-2 focus:ring-ink focus:ring-offset-2 focus:ring-offset-cream"
+      >
+        <div>
+          <div class="flex items-center justify-between gap-4 mb-5">
+            <span class="inline-block text-xs font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-ink text-cream">
+              Party &amp; Daily Top 15
+            </span>
+            <span
+              aria-hidden="true"
+              class="font-display text-2xl font-bold transition-transform duration-150 group-hover:translate-x-1"
+            >
+              &rarr;
+            </span>
+          </div>
+
+          <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-tight mb-2">
+            Edge Your Guess
+          </h2>
+          <p class="text-sm sm:text-base text-zinc-600 leading-relaxed mb-6">
+            Guess ranked Top 15 lists in Pass &amp; Play, Online Multiplayer, or the Daily Challenge.
+          </p>
+        </div>
+
+        <div class="pt-4 border-t border-zinc-200 flex items-center justify-between text-sm font-medium">
+          <span class="text-zinc-800">edgeyourguess.com</span>
+          <span class="underline underline-offset-4 group-hover:decoration-2">Go to game</span>
+        </div>
+      </a>
+
+      <!-- Option 2: KNOWZY GAMES -->
+      <a
+        href="https://knowzygames.com"
+        class="group relative flex flex-col justify-between rounded-2xl border-2 border-ink bg-cream p-7 sm:p-8 transition-all duration-150 hover:-translate-y-1 hover:bg-white hover:shadow-[6px_6px_0px_#09090B] focus:outline-none focus:ring-2 focus:ring-ink focus:ring-offset-2 focus:ring-offset-cream"
+      >
+        <div>
+          <div class="flex items-center justify-between gap-4 mb-5">
+            <span class="inline-block text-xs font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md border border-ink text-ink">
+              ChronoSort &amp; Lab
+            </span>
+            <span
+              aria-hidden="true"
+              class="font-display text-2xl font-bold transition-transform duration-150 group-hover:translate-x-1"
+            >
+              &rarr;
+            </span>
+          </div>
+
+          <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-tight mb-2">
+            KNOWZY GAMES
+          </h2>
+          <p class="text-sm sm:text-base text-zinc-600 leading-relaxed mb-6">
+            Play daily ChronoSort ordering puzzles and check out what is coming next in the lab.
+          </p>
+        </div>
+
+        <div class="pt-4 border-t border-ink/15 flex items-center justify-between text-sm font-medium">
+          <span class="text-zinc-800">knowzygames.com</span>
+          <span class="underline underline-offset-4 group-hover:decoration-2">Go to hub</span>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full max-w-4xl mx-auto px-6 py-6 border-t border-ink/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-zinc-600">
+    <span>games4group.com</span>
+    <div class="flex items-center gap-5">
+      <a href="https://www.edgeyourguess.com" class="hover:text-ink underline underline-offset-4">
+        Edge Your Guess
+      </a>
+      <a href="https://knowzygames.com" class="hover:text-ink underline underline-offset-4">
+        KNOWZY GAMES
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
